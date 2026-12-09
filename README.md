@@ -16,6 +16,10 @@ A swipe file of webinar slides and funnel pages from creators like Brook Hiddink
 ├── landing-pages/                      ← main webinar landing pages
 ├── registration-and-thank-you-pages/   ← signup confirmations, "you're registered" pages
 └── sales-and-checkout-pages/           ← order forms, sales pages after the webinar
+
+3-algojan-webinar/
+├── student-testimonials/   ← Jan's 21 student testimonials for the webinar
+└── whop-reviews/           ← Jan's 40+ Whop review screenshots
 ```
 
 ## How to upload images (from the GitHub website)
